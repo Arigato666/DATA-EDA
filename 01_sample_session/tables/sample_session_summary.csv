@@ -1,0 +1,16 @@
+﻿section,field,value
+raw_bdf,file,sub-01_ses-01_task-innerspeech_eeg.bdf
+raw_bdf,size_mb,735.34
+raw_bdf,type,RawEDF
+raw_bdf,n_channels,137
+raw_bdf,sfreq_hz,1024.0
+raw_bdf,duration_sec,1832.0
+raw_bdf,channel_types,"{'eeg': 136, 'stim': 1}"
+epochs_fif,file,sub-01_ses-01_eeg-epo.fif
+epochs_fif,size_mb,225.22
+epochs_fif,shape,"(200, 128, 1153)"
+epochs_fif,n_epochs,200
+epochs_fif,n_channels,128
+epochs_fif,sfreq_hz,256.0
+epochs_fif,tmin_sec,-0.5
+epochs_fif,tmax_sec,4.0

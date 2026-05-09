@@ -1,0 +1,13 @@
+﻿field,value
+Age,56
+Gender,F
+Recording_time,1832
+Ans_R,43
+Ans_W,2
+EMG_trials,"[ 44.,  55.,  56.,  59., 148., 155.]"
+Power_EXG7,"[1.6656e-09, 1.7897e-10, 3.0907e-11, 4.6529e-10, 3.1629e-09, 1.0009e-09]"
+Power_EXG8,"[1.4098e-09, 3.5228e-10, 2.2307e-10, 5.9129e-10, 6.0221e-09, 6.6293e-10]"
+Baseline_EXG7_mean,2.1510271959948184e-10
+Baseline_EXG8_mean,6.148708634155476e-11
+Baseline_EXG7_std,1.5097728063882982e-10
+Baseline_EXG8_std,4.116691114385579e-11
